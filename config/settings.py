@@ -134,9 +134,9 @@ USE_TZ = True
 
 # Cloudinary Configuration
 CLOUDINARY_STORAGE = {
-    'CLOUD_NAME': 'drd4ragof', # Replace with your Cloudinary Cloud Name
-    'API_KEY': '771981245583611',       # Replace with your Cloudinary API Key
-    'API_SECRET': 'dHGkvw5P8yM1_ucHvjvbCHl8_X0'  # Replace with your Cloudinary API Secret
+    'CLOUD_NAME': 'duhmlzjfr', # Replace with your Cloudinary Cloud Name
+    'API_KEY': '191655427161923',       # Replace with your Cloudinary API Key
+    'API_SECRET': '-q8x0mkUJzg_doQNLUql8WtAQe4'  # Replace with your Cloudinary API Secret
 }
 
 # We use RawMediaCloudinaryStorage to accept ALL file types, not just images
